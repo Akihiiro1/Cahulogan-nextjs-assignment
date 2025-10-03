@@ -1,0 +1,59 @@
+.card {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 22px;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 8px 30px rgba(20, 20, 40, 0.08);
+  text-align: center;
+}
+
+.profileImg {
+  border-radius: 50%;
+  border: 5px solid #2575fc;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 14px;
+  width: 200px;
+  height: 200px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.profileImg:hover {
+  transform: scale(1.06);
+  box-shadow: 0 8px 30px rgba(37,117,252,0.25);
+}
+
+h2 {
+  margin: 6px 0;
+  font-size: 1.3rem;
+}
+
+p {
+  margin: 6px 0;
+  color: #444;
+}
+
+.skills {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.skills span {
+  padding: 8px 14px;
+  background: #f1f6ff;
+  color: #16325c;
+  border-radius: 999px;
+  font-weight: 600;
+  transition: transform 0.18s ease, background 0.18s ease;
+  cursor: pointer;
+}
+
+.skills span:hover {
+  transform: scale(1.08);
+  background: #2575fc;
+  color: white;
+}

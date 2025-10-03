@@ -1,0 +1,136 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0a0a0a, #1c1c1c);
+  padding: 20px;
+}
+
+.card {
+  text-align: center;
+  background: url("https://wallpapercave.com/wp/wp6606114.jpg") no-repeat center center/cover;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+  margin-bottom: 20px;
+  max-width: 420px;
+  width: 100%;
+  color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+}
+
+.imageWrapper {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 50%;
+  border: 3px solid #fff;
+}
+
+.profileImage {
+  border-radius: 50%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.imageWrapper:hover .profileImage {
+  transform: scale(1.1);
+}
+
+.name {
+  font-size: 1.8rem;
+  margin: 15px 0 5px 0;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+
+.desc {
+  color: #ddd;
+  font-size: 1rem;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.6);
+}
+
+.age {
+  margin-top: 5px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #f5b642;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.7);
+}
+
+.skillsBox {
+  background: rgba(0,0,0,0.7);
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skillsBox:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.skillsBox h2 {
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+  color: #f8f8f8;
+}
+
+.skillsRow {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.skillsRow span {
+  background: rgba(255,255,255,0.1);
+  padding: 10px 15px;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  color: #fff;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.skillsRow span:hover {
+  background: rgba(255,255,255,0.3);
+  transform: translateY(-3px) scale(1.05);
+}
+
+@media (max-width: 500px) {
+  .imageWrapper {
+    width: 150px;
+    height: 150px;
+  }
+
+  .name {
+    font-size: 1.4rem;
+  }
+
+  .desc {
+    font-size: 0.9rem;
+  }
+
+  .age {
+    font-size: 0.9rem;
+  }
+
+  .skillsRow {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

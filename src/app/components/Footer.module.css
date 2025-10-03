@@ -1,0 +1,8 @@
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background: linear-gradient(90deg, #2575fc, #6a11cb);
+  color: white;
+  margin-top: 2rem;
+  border-radius: 12px 12px 0 0;
+}
